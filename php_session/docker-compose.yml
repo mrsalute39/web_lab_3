@@ -1,7 +1,7 @@
 services:
     php:
         image: php:8.2-fpm
-        container_name: lab2_php
+        container_name: lab3_php
         volumes:
             - ./www:/var/www/html
         expose:
